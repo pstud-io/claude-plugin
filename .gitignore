@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Personal Claude Code settings (shared ones live in .claude/settings.json)
+.claude/settings.local.json
+
+# Packaged plugin zips made for uploading to claude.ai
+*.zip
+*.plugin
+
+# Node tooling (if Prettier is ever installed locally)
+node_modules/
+
+# Secrets
+.env
+.env.*
