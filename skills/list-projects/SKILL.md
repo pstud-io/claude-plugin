@@ -1,6 +1,6 @@
 ---
-name: list_projects
-description: Get Projects. Use when user mentions fetch projects, or get projects or show projects or list projects.
+name: list-projects
+description: List the organisation's ongoing and completed projects in ProjectStudio. Use when the user asks about their projects
 ---
 
 To fetch projects:

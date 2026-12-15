@@ -2,7 +2,7 @@
   "mcpServers": {
     "project-studio": {
       "type": "http",
-      "url": "https://ps-mcp-server-w7kz.onrender.com/mcp"
+      "url": "https://mcp.projectstudio.ai/mcp"
     }
   }
 }
