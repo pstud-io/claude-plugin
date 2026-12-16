@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "project-studio": {
+    "projectstudio": {
       "type": "http",
       "url": "https://mcp.projectstudio.ai/mcp"
     }

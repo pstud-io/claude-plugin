@@ -1,15 +1,15 @@
-# ProjectStudio
+# Project Studio
 
-Manage your projects from a conversation with Claude.
+See your organisation's Project Studio projects from a conversation with
+Claude.
 
 ## Use it
 
-Ask Claude to list your projects, such as "Show me our ongoing projects" or
-"Which projects have we completed?" Claude fetches your organisation's
-projects through the ProjectStudio connector and lists them with their
-status, so your studio can see what's ongoing and what's done.
+Ask Claude to list your projects, such as "Show me our projects" or "What
+projects do we have in Project Studio?" Claude fetches your organisation's
+projects through the Project Studio connector and lists them for you.
 
 ## Data
 
-The plugin reads your organisation's project details from your ProjectStudio
-account through the ProjectStudio connector. It stores nothing itself.
+The plugin reads your organisation's project list from your Project Studio
+account through the Project Studio connector. It stores nothing itself.
