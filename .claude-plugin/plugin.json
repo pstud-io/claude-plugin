@@ -3,6 +3,7 @@
   "displayName": "ProjectStudio.ai",
   "version": "1.0.0",
   "description": "Project Management",
+  "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "Ouli Designs and Projects Pvt. Ltd.",
     "url": "https://www.projectstudio.ai/"
