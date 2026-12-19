@@ -7,12 +7,12 @@ tasks, from a conversation with Claude.
 
 Connect your ProjectStudio account, then ask Claude in your own words.
 
-- **Projects:** "Show me our projects" or "Find the Bandra villa project."
-- **Tasks:** "What's overdue on the Juhu flat?" or "Show my high priority
+- **Projects:** "Show me our projects" or "Find the Sample villa project."
+- **Tasks:** "What's overdue on the Example flat?" or "Show my high priority
   snags across all projects." You can narrow tasks by project, assignee,
   creator, priority, stage, type, due date or search text. Claude asks which
   project you mean if you don't say.
-- **New tasks:** "Create a task on the Juhu flat for Priya: order the kitchen
+- **New tasks:** "Create a task on the Example flat for Alex: order the kitchen
   tiles by Friday." Claude asks for the project, assignee or title if you
   leave one out.
 - **People:** "Who's on our team?" or "List our vendors." If several people

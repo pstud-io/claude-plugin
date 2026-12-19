@@ -30,7 +30,7 @@ Don't ask about these. Use the default unless the user mentions them.
 | `due_time` | the time now | "at 4:30 pm" → `16:30`, in the user's own local time. Don't convert it to UTC. |
 | `task_type` | `task` | "snag"/"defect" → `snag`; "issue" → `issue`; "follow-up" → `followup`; "request" → `request`; "hindrance"/"blocker" → `hindrance` |
 | `priority` | `medium` | "urgent"/"important" → `high`; "low priority"/"whenever" → `low` |
-| `cc` | nobody | "cc Rahul and Priya", "keep Rahul in the loop" → a list of their IDs |
+| `cc` | nobody | "cc Jamie and Alex", "keep Jamie in the loop" → a list of their IDs |
 
 The status is always set to ongoing. If the user asks for another status, say new tasks always start as ongoing.
 
@@ -50,7 +50,7 @@ If the user didn't name a project, ask for its name. Don't show a list of projec
 `assigned` and `cc` take IDs, never names.
 
 1. "Me", "myself" → `"me"`. No lookup needed.
-2. Otherwise call `list_users` once (it takes no arguments and returns everyone) and match each name against `contact_details.name`, ignoring case. Partial names count.
+2. Otherwise call `list_users` once (it takes no arguments and returns everyone) and match each name against the name in each person's `contact_details`, ignoring case. Partial names count.
 3. Exactly one match → use that person's `id` (not anything under `contact_details`).
 4. More than one match → **stop and ask.** Show a numbered list with what tells them apart (email, phone, user type, admin). Never guess. If several names are unclear, ask about all of them in one message.
 5. No match → say so and offer to show the full list. Don't create the task without someone the user asked for.
@@ -59,16 +59,16 @@ Staff, vendors and clients can all be assigned or put in CC.
 
 ## Example prompts
 
-- "Create a task on the Bandra villa for Priya Shah: order the kitchen tiles." → look up both → `project`, `assigned`, `title: "Order the kitchen tiles"`
+- "Create a task on the Sample villa for Alex Doe: order the kitchen tiles." → look up both → `project`, `assigned`, `title: "Order the kitchen tiles"`
 - "Add a task." → "Which project is it for, who should I assign it to, and what's the title?"
-- "Add a task for me on the Juhu flat." → `assigned: "me"`; ask only for the title
-- "Remind Rahul to call the electrician tomorrow at 11 am, Juhu flat." → `title: "Call the electrician"`, tomorrow's date, `due_time: "11:00"`
-- "Log an urgent snag on the Bandra villa: cracked tile in the master bathroom. Assign it to Rahul and cc Priya and me." → `task_type: "snag"`, `priority: "high"`, `title: "Cracked tile in the master bathroom"`, `assigned: <Rahul's id>`, `cc: [<Priya's id>, "me"]`
-- "Raise a request with the client on the Juhu flat to approve the 2D drawings, you pick the title." → `task_type: "request"`, title from the context; ask which client if it's unclear
-- "Assign it to Gaurav." when several people are called Gaurav → numbered list, ask which one
+- "Add a task for me on the Example flat." → `assigned: "me"`; ask only for the title
+- "Remind Jamie to call the electrician tomorrow at 11 am, Example flat." → `title: "Call the electrician"`, tomorrow's date, `due_time: "11:00"`
+- "Log an urgent snag on the Sample villa: cracked tile in the master bathroom. Assign it to Jamie and cc Alex and me." → `task_type: "snag"`, `priority: "high"`, `title: "Cracked tile in the master bathroom"`, `assigned: <Jamie's id>`, `cc: [<Alex's id>, "me"]`
+- "Raise a request with the client on the Example flat to approve the 2D drawings, you pick the title." → `task_type: "request"`, title from the context; ask which client if it's unclear
+- "Assign it to Sam." when several people are called Sam → numbered list, ask which one
 - "Create this task in all projects." → explain a task belongs to one project, ask which
 
-**Several tasks at once** ("add these five tasks to the Juhu flat"): settle everything that's missing for all of them first, then call `create_task` once for each.
+**Several tasks at once** ("add these five tasks to the Example flat"): settle everything that's missing for all of them first, then call `create_task` once for each.
 
 ## After creating
 
