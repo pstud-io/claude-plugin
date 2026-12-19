@@ -1,15 +1,26 @@
-# Project Studio
+# ProjectStudio
 
-See your organisation's Project Studio projects from a conversation with
-Claude.
+Look up your interior design studio's projects, tasks and people from a
+conversation with Claude.
 
 ## Use it
 
-Ask Claude to list your projects, such as "Show me our projects" or "What
-projects do we have in Project Studio?" Claude fetches your organisation's
-projects through the Project Studio connector and lists them for you.
+Connect your ProjectStudio account, then ask Claude in your own words.
+
+- **Projects:** "Show me our projects" or "Find the Bandra villa project."
+- **Tasks:** "What's overdue on the Juhu flat?" or "Show my high priority
+  snags across all projects." You can narrow tasks by project, assignee,
+  creator, priority, stage, type, due date or search text. Claude asks which
+  project you mean if you don't say.
+- **People:** "Who's on our team?" or "List our vendors." If several people
+  share a name, Claude asks which one you mean.
+
+The plugin only looks things up. It doesn't create or change anything in
+ProjectStudio.
 
 ## Data
 
-The plugin reads your organisation's project list from your Project Studio
-account through the Project Studio connector. It stores nothing itself.
+The plugin reads project and task details from your ProjectStudio account,
+along with the names, email addresses and phone numbers of the staff, vendors
+and clients in your organisation. Your searches and filters are sent to
+ProjectStudio through its connector. The plugin stores nothing itself.
