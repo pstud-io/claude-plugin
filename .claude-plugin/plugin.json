@@ -1,10 +1,12 @@
 {
   "name": "projectstudio",
   "displayName": "ProjectStudio.ai",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Project Management",
   "author": {
-    "name": "Ouli Designs and Projects Pvt. Ltd."
+    "name": "Ouli Designs and Projects Pvt. Ltd.",
+    "url": "https://www.projectstudio.ai/"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.projectstudio.ai/privacypolicy/"
 }
