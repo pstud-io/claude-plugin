@@ -1,18 +1,11 @@
 # ProjectStudio
 
-Connect Claude to your ProjectStudio account. ProjectStudio is project
-management software for interior design studios.
+See your organisation's Project Studio projects from a conversation with Claude.
 
 ## Use it
 
-Connect your ProjectStudio account, then ask Claude for a ProjectStudio
-greeting. Claude says hello and wishes you a good day.
-
-You can ask in your own words, such as "Give me a ProjectStudio greeting" or
-"Say hello from ProjectStudio."
+Ask Claude to list your projects, such as "Show me our projects" or "What projects do we have in Project Studio?" Claude fetches your organisation's projects through the Project Studio connector and lists them for you.
 
 ## Data
 
-The plugin connects to your ProjectStudio account through the ProjectStudio
-connector. The greeting doesn't read or change anything in your account. The
-plugin stores nothing itself.
+The plugin reads your organisation's project list from your Project Studio account through the Project Studio connector. It stores nothing itself.
